@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: block3-profiles
+bd:
+  url: int.nter.com:5432
